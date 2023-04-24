@@ -18,3 +18,7 @@ Since we want to keep our git history in sync with upstream as well as publish H
 -  To fetch upstream changes from time to time, we rebase `origin/main` on `upstream/main` using `git pull upstream main --rebase` and `git rebase --skip` any commits that made it into `upstream/main`
 
 We will be rewriting histories of `main` and `release` this way but seems simplest for now. Open to suggestions.
+
+## Publishing
+
+Docs [here](https://www.notion.so/highbeamco/Contributing-to-Unit-SDK-0b20e2b3c8f941e49e8d9f31d0b5ac9f?pvs=4).
